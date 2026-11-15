@@ -52,5 +52,5 @@ UX design foundations
 
 ---
 
-📍 Petaling Jaya, Malaysia  
+📍 Malaysia  
 🌐 [joyce-personal-website-xi.vercel.app](https://joyce-personal-website-xi.vercel.app/)
