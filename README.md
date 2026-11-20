@@ -2,7 +2,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=teohweibin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F270719891%3Fu%3Ddd3ecf338c0e5469b35b69a4bb33b0b25d424a6b%26v%3D4" alt="teohweibin hero visual" />
 </p>
 
-<p align="center"><b>Joyce Wei Bin </b> · Frontend or full-stack engineer<br/><sub>Statistics @ Universiti Malaya, Data Analytics minor · building AI products &amp; analytics dashboards</sub></p>
+<p align="center"><b>Joyce Wei Bin </b>  <br/><sub>Statistics @ Universiti Malaya, Data Analytics minor · building AI products &amp; analytics dashboards</sub></p>
 
 <p align="center"><a href="https://github.com/teohweibin">GitHub</a> · <a href="https://joyce-personal-website-xi.vercel.app/">Website</a></p>
 
