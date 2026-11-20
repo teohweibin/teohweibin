@@ -1,56 +1,68 @@
-## Hi, I'm Joyce 👋
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=teohweibin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F270719891%3Fu%3Ddd3ecf338c0e5469b35b69a4bb33b0b25d424a6b%26v%3D4" alt="teohweibin hero visual" />
+</p>
 
-Statistics major with a Data Analytics minor at **Universiti Malaya**.
+<p align="center"><b>Joyce Wei Bin </b> · Frontend or full-stack engineer<br/><sub>Statistics @ Universiti Malaya, Data Analytics minor · building AI products &amp; analytics dashboards</sub></p>
 
-I build practical AI-powered products and use data to turn messy problems into clear decisions — caring about both the logic behind a solution and the experience of using it.
+<p align="center"><a href="https://github.com/teohweibin">GitHub</a> · <a href="https://joyce-personal-website-xi.vercel.app/">Website</a></p>
 
-🔍 **Open to a Data Analyst internship starting March 2027**, and to roles in AI engineering, data analytics or business intelligence.
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=teohweibin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F270719891%3Fu%3Ddd3ecf338c0e5469b35b69a4bb33b0b25d424a6b%26v%3D4" alt="teohweibin projects visual" />
+</p>
 
-### Selected projects
+- [JagaCare](https://github.com/teohweibin/JagaCare) · ★ 0 — Calm scam checker for seniors
+- [MedAssistant](https://github.com/teohweibin/MedAssistant) · ★ 0 — Clinical care platform covering appointments, medication reminders, patient records, symptom analysi
+- [MulePulse](https://github.com/teohweibin/MulePulse) · ★ 0 — AI fraud intelligence workspace that detects cross-institutional mule networks before victims report
+- [nexris-tetris](https://github.com/teohweibin/nexris-tetris) · ★ 0 — A cyberpunk-themed Tetris clone built with HTML, CSS, and JavaScript
+- [StockWise-AI](https://github.com/teohweibin/StockWise-AI) · ★ 0 — AI inventory dashboard combining stock monitoring, market news and recommendations for business deci
+- [teohweibin](https://github.com/teohweibin/teohweibin) · ★ 0 — Profile README
 
-| Project | What it does |
-|---|---|
-| **[JagaCare](https://github.com/teohweibin/JagaCare)** | Anti-scam checker for elderly Malaysians — screens WhatsApp, Telegram and SMS messages, screenshots and voice notes |
-| **[MulePulse](https://github.com/teohweibin/MulePulse)** | Fraud intelligence workspace that surfaces cross-institutional mule networks before victims report losses |
-| **[StockWise-AI](https://github.com/teohweibin/StockWise-AI)** | Inventory dashboard combining stock monitoring, market news and AI recommendations for business decisions |
-| **[MedAssistant](https://github.com/teohweibin/MedAssistant)** | Clinical care platform — appointments, medication reminders, patient records, symptom analysis and follow-up |
-| **[nexris-tetris](https://github.com/teohweibin/nexris-tetris)** | Cyberpunk-themed Tetris clone built from scratch in vanilla JS |
-| **[Portfolio](https://joyce-personal-website-xi.vercel.app/)** | Full project writeups, dashboards and analytics work |
+</details>
 
-Analytics work — Power BI dashboards on telecom churn, Spotify user behaviour and smart-city transit — lives on the [portfolio site](https://joyce-personal-website-xi.vercel.app/).
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=teohweibin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F270719891%3Fu%3Ddd3ecf338c0e5469b35b69a4bb33b0b25d424a6b%26v%3D4" alt="teohweibin stack visual" />
+</p>
 
-### Toolbox
+</details>
 
-**Statistics & data**
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<b>12</b> public repositories, <b>0</b> stars, <b>320</b> contributions in the last year, a longest streak of <b>6</b> days and <b>4</b> followers.
 
-Time-series forecasting · regression & GLMs · multivariate analysis · hypothesis testing · logistic regression · decision trees
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=teohweibin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F270719891%3Fu%3Ddd3ecf338c0e5469b35b69a4bb33b0b25d424a6b%26v%3D4" alt="teohweibin stats visual" />
+</p>
 
-**Build**
+</details>
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-**Design**
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=teohweibin&theme=neon" alt="teohweibin contribution activity" />
+</p>
 
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+</details>
 
-UX design foundations
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=teohweibin&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F270719891%3Fu%3Ddd3ecf338c0e5469b35b69a4bb33b0b25d424a6b%26v%3D4" alt="teohweibin social visual" />
+</p>
 
-📍 Malaysia  
-🌐 [joyce-personal-website-xi.vercel.app](https://joyce-personal-website-xi.vercel.app/)
+</details>
+
+<p align="center"><sub>Joyce Wei Bin  · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
