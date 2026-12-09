@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/teohweibin/teohweibin/main/assets/blackhole.svg?v=3" width="100%" alt="" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Michroma&weight=400&size=30&duration=6000&pause=2500&color=F3C77B&center=true&vCenter=true&width=700&height=62&lines=JOYCE+WEI+BIN" alt="Joyce Wei Bin" />
+  <img src="https://raw.githubusercontent.com/teohweibin/teohweibin/main/assets/name.svg" width="620" alt="Joyce Wei Bin" />
 </p>
 
 <p align="center">
