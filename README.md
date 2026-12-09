@@ -64,7 +64,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/teohweibin/teohweibin/main/assets/momentum.svg?v=20261209" width="100%" alt="Contribution totals and streaks" />
+  <img src="https://profilekit.vercel.app/api/stats?username=teohweibin&font=space-grotesk&hide_title=true&bg_color=0E0A06&text_color=EADCC6&icon_color=D9A040&accent_color=E8A33D&border_color=3A2A14&hide=issues,stars&card_width=520" width="520" alt="Total commits, pull requests, repositories and projects contributed to" />
 </p>
 
 </details>
