@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=500&size=19&duration=3600&pause=900&color=E8A33D&center=true&vCenter=true&width=660&height=44&lines=Turning+messy+problems+into+clear+decisions;Statistics+major+%C2%B7+Data+Analytics+minor+%C2%B7+Universiti+Malaya;Open+to+a+Data+Analyst+internship+%E2%80%A2+March+2027" alt="Statistics major · Data Analytics minor · open to a Data Analyst internship from March 2027" />
+  <img src="https://raw.githubusercontent.com/teohweibin/teohweibin/main/assets/tagline.svg" width="660" alt="Turning messy problems into clear decisions. Statistics major, Data Analytics minor, Universiti Malaya. Open to a Data Analyst or AI-related internship from March 2027." />
 </p>
 
 <p align="center">
