@@ -64,7 +64,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=teohweibin&hide_border=true&background=0C0704&stroke=4A2410&ring=E8A33D&fire=FFD79A&currStreakLabel=E8A33D&sideLabels=E0C9A6&dates=8A7A66&currStreakNum=FFF3DC&sideNums=FFF3DC" alt="Contribution streak" />
+  <img src="https://raw.githubusercontent.com/teohweibin/teohweibin/main/assets/momentum.svg?v=20261209" width="100%" alt="Contribution totals and streaks" />
 </p>
 
 </details>
