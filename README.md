@@ -1,15 +1,19 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0c2a,40:312e81,70:6d28d9,100:a855f7&height=210&section=header&text=Joyce%20Wei%20Bin&fontColor=ffffff&fontSize=44&fontAlignY=34&desc=Statistics%20%C2%B7%20Data%20Analytics%20%C2%B7%20Universiti%20Malaya&descAlignY=54&descSize=16&animation=fadeIn" width="100%" alt="Joyce Wei Bin" />
+<img src="https://raw.githubusercontent.com/teohweibin/teohweibin/main/assets/blackhole.svg" width="100%" alt="" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=19&duration=3600&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=46&lines=Turning+messy+problems+into+clear+decisions;Statistics+major+%C2%B7+Data+Analytics+minor;Open+to+a+Data+Analyst+internship+%E2%80%A2+March+2027" alt="Statistics major · Data Analytics minor · open to a Data Analyst internship from March 2027" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Michroma&weight=400&size=30&duration=6000&pause=2500&color=F3C77B&center=true&vCenter=true&width=700&height=62&lines=JOYCE+WEI+BIN" alt="Joyce Wei Bin" />
 </p>
 
 <p align="center">
-  <a href="https://joyce-personal-website-xi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=vercel&logoColor=E9D5FF&labelColor=0B1026" alt="Portfolio" /></a>
-  <a href="https://github.com/teohweibin"><img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=E9D5FF&labelColor=0B1026" alt="GitHub" /></a>
+  <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=500&size=19&duration=3600&pause=900&color=E8A33D&center=true&vCenter=true&width=660&height=44&lines=Turning+messy+problems+into+clear+decisions;Statistics+major+%C2%B7+Data+Analytics+minor+%C2%B7+Universiti+Malaya;Open+to+a+Data+Analyst+internship+%E2%80%A2+March+2027" alt="Statistics major · Data Analytics minor · open to a Data Analyst internship from March 2027" />
 </p>
 
-<p align="center"><sub>✧&nbsp; ·&nbsp; ·&nbsp; ✦&nbsp; ·&nbsp; ·&nbsp; ✧</sub></p>
+<p align="center">
+  <a href="https://joyce-personal-website-xi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8A4210?style=for-the-badge&logo=vercel&logoColor=FFE8C7&labelColor=140C06" alt="Portfolio" /></a>
+  <a href="https://github.com/teohweibin"><img src="https://img.shields.io/badge/GitHub-5A2E0A?style=for-the-badge&logo=github&logoColor=FFE8C7&labelColor=140C06" alt="GitHub" /></a>
+</p>
+
+<p align="center"><sub>✦&nbsp; ·&nbsp; ·&nbsp; ✧&nbsp; ·&nbsp; ·&nbsp; ✦</sub></p>
 
 <details open>
 <summary><b>🪐 &nbsp;Projects</b></summary>
@@ -27,57 +31,57 @@
 
 </details>
 
-<p align="center"><sub>✧&nbsp; ·&nbsp; ·&nbsp; ✦&nbsp; ·&nbsp; ·&nbsp; ✧</sub></p>
+<p align="center"><sub>✦&nbsp; ·&nbsp; ·&nbsp; ✧&nbsp; ·&nbsp; ·&nbsp; ✦</sub></p>
 
 <details open>
 <summary><b>🛰️ &nbsp;Stack</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/R-312E81?style=for-the-badge&logo=r&logoColor=E9D5FF&labelColor=0B1026" alt="R" />
-  <img src="https://img.shields.io/badge/Python-4C1D95?style=for-the-badge&logo=python&logoColor=E9D5FF&labelColor=0B1026" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-5B21B6?style=for-the-badge&logo=postgresql&logoColor=E9D5FF&labelColor=0B1026" alt="SQL" />
-  <img src="https://img.shields.io/badge/Power%20BI-6D28D9?style=for-the-badge&logo=powerbi&logoColor=E9D5FF&labelColor=0B1026" alt="Power BI" />
+  <img src="https://img.shields.io/badge/R-5A2E0A?style=for-the-badge&logo=r&logoColor=FFE8C7&labelColor=140C06" alt="R" />
+  <img src="https://img.shields.io/badge/Python-7C3A0B?style=for-the-badge&logo=python&logoColor=FFE8C7&labelColor=140C06" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-9A4A0E?style=for-the-badge&logo=postgresql&logoColor=FFE8C7&labelColor=140C06" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-B85C12?style=for-the-badge&logo=powerbi&logoColor=FFE8C7&labelColor=140C06" alt="Power BI" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-6D28D9?style=for-the-badge&logo=react&logoColor=E9D5FF&labelColor=0B1026" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=E9D5FF&labelColor=0B1026" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-8B5CF6?style=for-the-badge&logo=typescript&logoColor=E9D5FF&labelColor=0B1026" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind-9333EA?style=for-the-badge&logo=tailwindcss&logoColor=E9D5FF&labelColor=0B1026" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Supabase-A855F7?style=for-the-badge&logo=supabase&logoColor=E9D5FF&labelColor=0B1026" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Git-C026D3?style=for-the-badge&logo=git&logoColor=E9D5FF&labelColor=0B1026" alt="Git" />
+  <img src="https://img.shields.io/badge/React-B85C12?style=for-the-badge&logo=react&logoColor=FFE8C7&labelColor=140C06" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-C96A14?style=for-the-badge&logo=nextdotjs&logoColor=FFE8C7&labelColor=140C06" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-D97706?style=for-the-badge&logo=typescript&logoColor=FFE8C7&labelColor=140C06" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind-E08A1E?style=for-the-badge&logo=tailwindcss&logoColor=FFE8C7&labelColor=140C06" alt="Tailwind" />
+  <img src="https://img.shields.io/badge/Supabase-E8A33D?style=for-the-badge&logo=supabase&logoColor=FFE8C7&labelColor=140C06" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Git-F0B860?style=for-the-badge&logo=git&logoColor=FFE8C7&labelColor=140C06" alt="Git" />
 </p>
 
 <p align="center"><sub>Time-series forecasting · regression &amp; GLMs · multivariate analysis · hypothesis testing · logistic regression · decision trees</sub></p>
 
 </details>
 
-<p align="center"><sub>✧&nbsp; ·&nbsp; ·&nbsp; ✦&nbsp; ·&nbsp; ·&nbsp; ✧</sub></p>
+<p align="center"><sub>✦&nbsp; ·&nbsp; ·&nbsp; ✧&nbsp; ·&nbsp; ·&nbsp; ✦</sub></p>
 
 <details open>
 <summary><b>✨ &nbsp;Momentum</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=teohweibin&hide_border=true&background=0D1117&stroke=312E81&ring=A855F7&fire=E9D5FF&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=6E7681&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=teohweibin&hide_border=true&background=0C0704&stroke=4A2410&ring=E8A33D&fire=FFD79A&currStreakLabel=E8A33D&sideLabels=E0C9A6&dates=8A7A66&currStreakNum=FFF3DC&sideNums=FFF3DC" alt="Contribution streak" />
 </p>
 
 </details>
 
-<p align="center"><sub>✧&nbsp; ·&nbsp; ·&nbsp; ✦&nbsp; ·&nbsp; ·&nbsp; ✧</sub></p>
+<p align="center"><sub>✦&nbsp; ·&nbsp; ·&nbsp; ✧&nbsp; ·&nbsp; ·&nbsp; ✦</sub></p>
 
 <details open>
 <summary><b>💫 &nbsp;Say hello</b></summary>
 <br/>
 
 <p align="center">
-  <a href="https://joyce-personal-website-xi.vercel.app/"><img src="https://img.shields.io/badge/Website-6D28D9?style=for-the-badge&logo=vercel&logoColor=E9D5FF&labelColor=0B1026" alt="Website" /></a>
-  <a href="https://github.com/teohweibin"><img src="https://img.shields.io/badge/GitHub-312E81?style=for-the-badge&logo=github&logoColor=E9D5FF&labelColor=0B1026" alt="GitHub" /></a>
+  <a href="https://joyce-personal-website-xi.vercel.app/"><img src="https://img.shields.io/badge/Website-B85C12?style=for-the-badge&logo=vercel&logoColor=FFE8C7&labelColor=140C06" alt="Website" /></a>
+  <a href="https://github.com/teohweibin"><img src="https://img.shields.io/badge/GitHub-5A2E0A?style=for-the-badge&logo=github&logoColor=FFE8C7&labelColor=140C06" alt="GitHub" /></a>
 </p>
 
 <p align="center"><sub>📍 Petaling Jaya, Malaysia</sub></p>
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,30:6d28d9,60:312e81,100:0b0c2a&height=140&section=footer" width="100%" alt="" />
+<p align="center"><sub>✦&nbsp; ·&nbsp; ·&nbsp; ✧&nbsp; ·&nbsp; ·&nbsp; ✦</sub></p>
